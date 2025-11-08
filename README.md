@@ -1,57 +1,102 @@
-<div class="Box mt-4 ">
-  <div class="Box-body p-4">   
-    
-<h3 align="center" dir="auto"><a id="user-content-a-passionate-django--php-developer-from-india" class="anchor" aria-hidden="true" tabindex="-1" href="#a-passionate-django--php-developer-from-india"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>A Passionate Experienced Senior Software Developer | PHP/Perl/Python | Web Development (Django, Laravel, Codeigniter) | API (FastAPI) | Problem Solver | Innovator from India</h3>
-<p align="left" dir="auto"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nikjha" alt="nikjha" data-canonical-src="https://github-profile-trophy.vercel.app/?username=nikjha" style="max-width: 100%;"></a> </p>
-<ul dir="auto">
-<li>
-<p dir="auto">🔭 I’m currently working on <a href="https://github.com/nikjha/institute-franchise-software">institute franchise software</a></p>
-</li>
-<li>
-<p dir="auto">🌱 I’m currently learning <strong>Django-Channels</strong></p>
-</li>
-<li>
-<p dir="auto">🔭 I’m currently working on <a href="https://github.com/nikjha/institute-franchise-software">institute franchise software</a></p>
-</li>
-<li>
-<p dir="auto">💬 Ask me about <strong>Python, Django,FastAPI, Flask, Django REST Framework, REST API, Javascript, PHP, PERL, Laravel, Codeigniter, Yii, Cake PHP, Wordpress, Opencart and Magento</strong></p>
-</li>
-<li>
-<p dir="auto">📫 How to reach me <strong><a href="mailto:nikjha2552@gmail.com">nikjha2552@gmail.com</a></strong></p>
-</li>
-<li>
-<p dir="auto">📄 Know about my experiences <a href="[https://flowcv.me/thouseef](https://www.linkedin.com/in/niraj-kumar-jha/)" rel="nofollow">Follow Me</a></p>
-</li>
+<!-- 💫 GitHub Profile for Niraj Kumar Jha -->
 
-</ul>
-<h3 align="left" dir="auto"><a id="user-content-connect-with-me" class="anchor" aria-hidden="true" tabindex="-1" href="#connect-with-me"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Connect with me:</h3>
-<p align="left" dir="auto">
-<a href="https://twitter.com/jhanirajkr" rel="nofollow"><img align="center" src="https://raw.githubusercontent.com/nikjha/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nikjha" height="30" width="40" style="max-width: 100%;"></a>
-<a href="https://linkedin.com/in/niraj-kumar-jha" rel="nofollow"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="niraj kumar jha" height="30" width="40" style="max-width: 100%;"></a>
-<a href="https://instagram.com/nikisniraj" rel="nofollow"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="thousii_554" height="30" width="40" style="max-width: 100%;"></a>
+<h1 align="center">Hi 👋, I'm Niraj Kumar Jha</h1>
+<h3 align="center">
+🚀 Passionate Senior Software Developer | PHP • Python • Perl | Django • Laravel • FastAPI | Problem Solver | Innovator
+</h3>
 
+---
+
+### 👨‍💻 About Me  
+
+I’m an accomplished **Senior Software Developer** with over **8 years of professional experience** in building high-performance, scalable web applications.  
+
+My expertise spans **PHP (Laravel, CodeIgniter, Yii, CakePHP)** and **Python (Django, Flask, FastAPI)** — along with practical experience in **Perl scripting** for automation and backend development.  
+
+I specialize in creating **robust, efficient, and maintainable solutions** for complex business problems while ensuring code quality and system performance.  
+
+---
+
+### ⚡ Current Focus  
+- 🔭 Working on: [Institute Franchise Software](https://github.com/nikjha/institute-franchise-software)  
+- 🌱 Learning: **Django Channels** for building real-time applications  
+- 💡 Exploring: **Microservices Architecture & Cloud Deployments**  
+
+---
+
+### 🧠 Tech Stack  
+
+#### 💻 Languages  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Perl](https://img.shields.io/badge/Perl-39457E?style=for-the-badge&logo=perl&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7E017?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+#### 🧩 Frameworks & Libraries  
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+
+#### 🗄️ Databases & Tools  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+### 💬 Ask Me About  
+**Python, Django, FastAPI, Flask, REST APIs, PHP, Laravel, CodeIgniter, Yii, CakePHP, Perl, JavaScript, WordPress, OpenCart, and Magento**
+
+---
+
+### 📫 Connect With Me  
+
+<p align="left">
+  <a href="mailto:nikjha2552@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/niraj-kumar-jha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/jhanirajkr"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://instagram.com/nikisniraj"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
-<h3 align="left" dir="auto"><a id="user-content-languages-and-tools" class="anchor" aria-hidden="true" tabindex="-1" href="#languages-and-tools"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>Languages and Tools:</h3>
-<p align="left" dir="auto"> <a href="https://aws.amazon.com" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://babeljs.io/" rel="nofollow"> <img  src="https://camo.githubusercontent.com/1abf71d00a4a13bfdeccdc131c65f02644fae4e746289bd7c21bf1d2af986389/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f626162656c6a732f626162656c6a732d69636f6e2e737667" alt="babel" width="40" height="40" data-canonical-src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" style="max-width: 100%;"> </a> <a href="https://getbootstrap.com" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://www.cprogramming.com/" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://www.w3schools.com/css/" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://www.djangoproject.com/" rel="nofollow"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40" data-canonical-src="https://cdn.worldvectorlogo.com/logos/django.svg" style="max-width: 100%;"> </a><a href="https://firebase.google.com/" rel="nofollow"> <img alt="firebase" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" height="40" data-canonical-src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" style="max-width: 100%;"> </a> <a href="https://git-scm.com/" rel="nofollow"> <img alt="git" width="40" height="40" data-canonical-src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="max-width: 100%;"> </a> <a href="https://www.w3.org/html/" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://www.nginx.com" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://www.postgresql.org" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://postman.com" rel="nofollow"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40" data-canonical-src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" style="max-width: 100%;"> </a> <a href="https://www.python.org" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://reactjs.org/" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://redux.js.org" rel="nofollow"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40" style="max-width: 100%;"> </a> <a href="https://www.sqlite.org/" rel="nofollow"> <img alt="sqlite" width="40" height="40" data-canonical-src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" style="max-width: 100%;"> </a> <a href="https://www.php.net/" rel="nofollow"> <img alt="PHP" width="40" height="40" data-canonical-src="https://www.php.net/images/logos/new-php-logo.svg" src="https://www.php.net/images/logos/new-php-logo.svg" style="max-width: 100%;"> </a><a href="https://www.perl.org/" rel="nofollow"> <img alt="PERL" width="40" height="40" data-canonical-src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/perl-programming-language-icon.png" src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/perl-programming-language-icon.png" style="max-width: 100%;"> </a> <a href="https://www.laravel.com/" rel="nofollow"> <img alt="Laravel" width="40" height="40" data-canonical-src="https://cdn.worldvectorlogo.com/logos/laravel-2.svg" src="https://cdn.worldvectorlogo.com/logos/laravel-2.svg" style="max-width: 100%;"> </a> <a href="https://www.codeigniter.com/" rel="nofollow"> <img alt="Codeigniter" width="40" height="40" data-canonical-src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" style="max-width: 100%;"> </a>  </p>
 
-<p dir="auto">
-  <img align="center" src="https://camo.githubusercontent.com/d1bd8a634425bdf68115f258dbfc7b5d101786b9d8db39a7b652df5aeaca6b7b/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67733f757365726e616d653d6e696b6a68612673686f775f69636f6e733d74727565266c6f63616c653d656e266c61796f75743d636f6d70616374" alt="nikjha" data-canonical-src="https://github-readme-stats.vercel.app/api/top-langs?username=nikjha&amp;show_icons=true&amp;locale=en&amp;layout=compact" style="max-width: 100%;"></a></p>
-<p dir="auto">
-  
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nikjha&amp;" alt="nikjha" data-canonical-src="https://github-readme-streak-stats.herokuapp.com/?user=nikjha&amp;" style="max-width: 100%;"></a></p>
-</article>
-  </div>
-</div>
-# Niraj Kumar Jha
-I am an accomplished software developer with a strong track record of expertise in PHP[codeigniter, laravel, Yii frameworks], Python, and Perl. With over 8 years of hands-on experience in PHP development, I have led and contributed to various web projects and applications, specializing in creating robust, scalable, and efficient solutions.
+---
 
-In addition to my extensive PHP background of working more than 6 years in PHP, I bring 3+ years of adeptness in Python and Perl to the table. I have harnessed these languages effectively to script automation, craft practical tools, and develop applications of moderate complexity. This versatile skill set empowers me to tackle diverse challenges and deliver effective solutions seamlessly.
+### 🏆 Achievements  
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nikjha&theme=onedark&row=1&column=6" alt="GitHub Profile Trophy" />
+</p>
 
-In summary, my seasoned background in PHP development, paired with proficiency in Python, Django, Flask, FastAPI and Mason/Perl, positions me as a versatile software engineer. My diverse experience, technical finesse, and dedication converge to make me a valuable asset to any development team.
+---
 
+### 📊 GitHub Stats  
 
-Connect with me at: https://www.linkedin.com/in/niraj-kumar-jha/
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nikjha&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nikjha&theme=tokyonight" alt="GitHub Streak" />
+</p>
 
+---
 
+### 🧩 Summary  
+
+With **10+ years of experience** spanning **PHP, Python, and Perl**, I have built a proven track record as a **versatile, detail-oriented software engineer**. My strength lies in crafting scalable architectures, optimizing performance, and delivering end-to-end web solutions.  
+
+I take pride in being a **problem solver**, **innovator**, and **continuous learner** — always eager to explore emerging technologies and contribute to meaningful projects.
+
+---
+
+⭐ **_“Code is like humor. When you have to explain it, it’s bad.” — Cory House_**
 
