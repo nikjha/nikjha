@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me  
 
-I’m an accomplished **Senior Software Developer** with over **8 years of professional experience** in building high-performance, scalable web applications.  
+I’m an accomplished **Technical Architect** with over **16 years of professional experience** in building high-performance, scalable web applications.  
 
 My expertise spans **PHP (Laravel, CodeIgniter, Yii, CakePHP)** and **Python (Django, Flask, FastAPI)** — along with practical experience in **Perl scripting** for automation and backend development.  
 
